@@ -36,17 +36,21 @@ Follow these steps to set up and run DocuMind AI locally on your Windows environ
 1. **Clone the repository:**
    ```powershell
    git clone [https://github.com/yourusername/documind-ai-rag.git](https://github.com/yourusername/documind-ai-rag.git)
-   cd documind-ai-rag
-
-   Create and activate a virtual environment:
+   cd documind-ai-rag```
+   
+Create and activate a virtual environment:
 
 PowerShell
+
 python -m venv .venv
-.\.venv\Scripts\Activate.ps1
+.\.venv\Scripts\Activate.ps1 ```powershell
+
 Install dependencies:
 
 PowerShell
+
 pip install -r requirements.txt
+
 Environment Variables:
 Create a .env file in the root directory and add your Gemini API key:
 
@@ -55,13 +59,16 @@ GEMINI_API_KEY=your_api_key_here
 Run the application:
 
 PowerShell
+
 streamlit run app.py
-🚧 Limitations
+
+
+## 🚧 Limitations
 Vectors are stored in-memory via FAISS; the index resets when the application stops.
 
 Context window constraints limit the number of chunks that can be passed to the LLM for highly complex, multi-document synthesis queries.
 
-🔮 Future Scope
+##🔮 Future Scope
 Agentic Routing: Implement query classification to determine if a question requires document search or external web grounding.
 
 Persistent Storage: Transition from in-memory FAISS to a persistent vector database to save embeddings across sessions.
